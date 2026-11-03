@@ -1,7 +1,7 @@
 {
-  "version": "0.16.55",
-  "installer_url": "https://github.com/TheGuySmiling/FACT-Releases/releases/download/v0.16.55/FACT.Setup.v0.16.55.exe",
-  "sha256": "7dcf47d2c341e4e254b3f9cf6bc6a2584a8ebd9b68afc998539945e28904e0cf",
-  "notes": "FACT 0.16.55: Binder quantity reorganization with conserved moved costs, reviewed marketplace fee/postage allocation, Manual Updates filter, inventory and deal repair tools, compact approval screens, menu improvements and ordered Sync rounds. Update every PC before Sync. Real corrections remain manual.",
+  "version": "0.16.56",
+  "installer_url": "https://github.com/TheGuySmiling/FACT-Releases/releases/download/v0.16.56/FACT.Setup.v0.16.56.exe",
+  "sha256": "f06cca9e271223a3e4e97861ae6221bc87fecb285710b2b51342ee367659b622",
+  "notes": "FACT 0.16.56: compact Raw/Slab editors, CGC designations, optional saved stock-label QR, reviewed inventory-file updates, guarded price Undo and recorded-date repairs, richer recurring-error diagnostics. Update every PC before Sync. Real corrections remain manual.",
   "required": true
 }
