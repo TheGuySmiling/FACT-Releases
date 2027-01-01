@@ -1,7 +1,7 @@
 {
-  "version": "0.16.56",
-  "installer_url": "https://github.com/TheGuySmiling/FACT-Releases/releases/download/v0.16.56/FACT.Setup.v0.16.56.exe",
-  "sha256": "f06cca9e271223a3e4e97861ae6221bc87fecb285710b2b51342ee367659b622",
-  "notes": "FACT 0.16.56: compact Raw/Slab editors, CGC designations, optional saved stock-label QR, reviewed inventory-file updates, guarded price Undo and recorded-date repairs, richer recurring-error diagnostics. Update every PC before Sync. Real corrections remain manual.",
+  "version": "0.16.57",
+  "installer_url": "https://github.com/TheGuySmiling/FACT-Releases/releases/download/v0.16.57/FACT.Setup.v0.16.57.exe",
+  "sha256": "8c6022e9ff8eb06bf6fc588dca77ee30e748ae69e8b4a7ab0fbf8ebbc7fc3ee0",
+  "notes": "FACT 0.16.57: vertical labels, background printing with progress/cancel, clearer label queues, safer deal editing/date corrections, improved diagnostics and catalog lookup. Update every PC before Sync. Real corrections remain manual.",
   "required": true
 }
